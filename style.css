@@ -345,40 +345,52 @@ header {
   background: #3730a3;
   transform: translateY(-3px);
 }
-
-/* FOOTER */
-footer {
-  background: #08111f;
+/* Footer */
+.footer {
+  background: #0d1b2a;
   color: #fff;
-  padding: 50px 10%;
+  padding: 30px 8%;
 }
+
 .footer-top {
   display: flex;
   justify-content: space-between;
   align-items: center;
+  flex-wrap: wrap;
+  gap: 20px;
 }
-.footer-logo {
+
+.logo h2 {
   font-size: 28px;
-  font-weight: 700;
+  color: #fff;
 }
-.footer-logo i {
-  color: #2563eb;
-  margin-right: 8px;
+
+.social-links {
+  display: flex;
+  gap: 18px;
 }
-.social a {
+
+.social-links a {
   color: #fff;
   font-size: 22px;
-  margin-left: 18px;
-  transition: 0.3s;
+  text-decoration: none;
+  transition: 0.3s ease;
 }
-.social a:hover {
-  color: #2563eb;
+
+.social-links a:hover {
+  color: #00bcd4;
+  transform: translateY(-3px);
 }
-footer hr {
-  margin: 35px 0;
-  border: 1px solid rgba(255, 255, 255, 0.15);
+
+hr {
+  border: none;
+  height: 1px;
+  background: rgba(255, 255, 255, 0.2);
+  margin: 25px 0 15px;
 }
-footer p {
+
+.footer-bottom {
   text-align: center;
-  color: #bbb;
+  font-size: 15px;
+  color: #ccc;
 }
